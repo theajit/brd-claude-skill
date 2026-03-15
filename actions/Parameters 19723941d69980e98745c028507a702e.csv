@@ -1,0 +1,5 @@
+﻿Parameter,Type,Mandatory?,Comment
+data_object_reference,str,No,
+rel_paths_status_map,JSON,No,
+object_ids,ECA Fact,No,Please look inside for more information
+status,str,No,

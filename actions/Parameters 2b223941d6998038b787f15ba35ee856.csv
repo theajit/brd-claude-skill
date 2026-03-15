@@ -1,0 +1,6 @@
+﻿Parameter,Type,Mandatory?
+related_processes,object,Yes
+source,fact,Yes
+target,object,Yes
+aggregation_policy,string,Yes
+length,number,No

@@ -1,0 +1,20 @@
+﻿Name,Dependency,Categrory By event on,Event Status,Same Process / Cross Process
+change_third_party_user_access,invite user,,,same_process
+submit_step,,Step,,same_process
+undo_step,,Step,,same_process
+initiate_step,,Step,,same_process
+create_workflow,,Workflow,,same_process
+adjudicate_workflow,,,,same_process
+save_response,,Field,,same_process
+receive_integration,,Field,,same_process
+select_integration_result,,Field,,same_process
+adjudicate_integration_result,,,deprecated,same_process
+create_object,sync data object,Object,,cross_process
+update_object,sync data object,Object,,cross_process
+manual_integration_trigger,,Field,,same_process
+screening_initiated,"screen_entity, screen_related_workflows",Field,,same_process
+archive_workflow,,Workflow,,cross_process
+create_child_workflows,create_child_workflow_v2,Workflow,,same_process
+complete_start_workflow,start_workflow_v2,Workflow,,same_process
+select_data_object,,Field,,same_process
+unselect_data_object,,Field,,same_process

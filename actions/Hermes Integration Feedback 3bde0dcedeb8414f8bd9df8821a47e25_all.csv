@@ -1,0 +1,17 @@
+﻿Name,Assigned to,Complexity,Environment,Feedback Type,Reporter,Severity,Sprint,Status,Ticket Link
+Failure & Confirmation Alerts,Vaibhav Gupta,Medium,Prod,Missing feature,Swathi S,High,192,In progress,https://thevetted.atlassian.net/browse/OS3-6908
+Hermes connection update via UI failing,,,,Bug,"Sidharth, Ajit Kumar Satpathy",High,191,Testing,https://thevetted.atlassian.net/browse/OS3-6863
+Filter for API calls logs in Hermes V2,,,Prod,Missing feature,Swathi S,Critical,191,Done,https://thevetted.atlassian.net/browse/OS3-6739
+Hermes V2 token request content-type is rigid,,,,Missing feature,"Ajit Kumar Satpathy, Revanth Naidu Repalle",Medium,,In progress,
+Auth type not dropdown + following fields visibility,,Low,,UI change,,Medium,191 + 192,Testing,https://thevetted.atlassian.net/browse/OS3-6863
+Auth type encrypted,,Medium,,Backend change,,Medium,,Not started,
+Flow name / flow tag ambiguous,Aman Saxena,Low,,UI change,,Medium,191,Done,
+Flow tag inaccessible,Aman Saxena,Low,,UI change,,Medium,191,Done,
+Trigger management inaccessible,,Low,,UI change,,Low,,Rejected,
+Timezone configuration unavailable for triggers,,Low,,UI change,,Low,,Rejected,
+HTTP step config interface unintuitive,Aman Saxena,High,,UI change,,High,193,Not started,https://thevetted.atlassian.net/browse/OS3-7004
+Flows list not searchable & sortable,Aman Saxena,Low,,UI change,,Medium,192,In progress,
+Conditional statement config unintuitive,,Medium,,UI change,,Medium,192 + 193,In progress,
+Python code editor unintuitive,,Low,,UI change,,Low,192,In progress,
+Flow structure not drag-drop,,High,,UI change,,Medium,,Rejected,
+Post to Krypton step automation,,Medium,,,,High,193,Not started,https://thevetted.atlassian.net/browse/OS3-7218

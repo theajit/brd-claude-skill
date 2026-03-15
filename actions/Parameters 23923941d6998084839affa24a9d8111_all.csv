@@ -1,0 +1,5 @@
+﻿Parameter,Mandatory?,Type
+kind,Yes,string / text
+name,Yes,dictionary
+field_values,Yes,dictionary
+duplicate_check,No,dictionary

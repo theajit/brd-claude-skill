@@ -1,0 +1,4 @@
+﻿Parameter,Mandatory?,Type
+common_parent,Yes,object
+kind_tag,Yes,string
+relation_type,No,string

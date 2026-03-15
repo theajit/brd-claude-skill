@@ -1,0 +1,3 @@
+﻿Parameter,Mandatory?,Type
+workflow,Yes,object
+relation_type,Yes,string

@@ -1,0 +1,8 @@
+﻿Parameter,Description,Mandatory?,Type
+kind_to_status_map,"Maps workflow kind tags to the target status tags. Specifies which workflows (by kind) should be updated
+and to what status.",Yes,dictionary
+root_object_reference,"The reference tag for the central/root object. This acts as the anchor point for discovering all related
+objects and their workflows.",Yes,string
+relation_path_to_kind_map,"A mapping of relation paths (""self"" or foreign-key/property relationships) to lists of workflow kind tags.
+For each path, specifies which workflow kinds should be considered for status updates.",Yes,dictionary
+lock_steps_on_workflow,"If True, all steps in the updated workflows will be locked after their status is updated. This is a legacy behavior for parity with v1 actions and ideally should be handled by rules elsewhere. False by default.",No,boolean

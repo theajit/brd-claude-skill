@@ -1,0 +1,4 @@
+﻿Parameter,Mandatory?,Type
+data_object,Yes,object
+relation_name,Yes,string
+object_to_unset,Yes,object

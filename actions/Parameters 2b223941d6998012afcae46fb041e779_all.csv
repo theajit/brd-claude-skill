@@ -1,0 +1,5 @@
+﻿Parameter,Mandatory?,Type
+kind,Yes,string
+name,Yes,OneOrManyFact
+field_values,Yes,object
+data_object_reference_to_objects,Yes,object

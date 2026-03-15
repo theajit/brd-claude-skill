@@ -1,0 +1,4 @@
+﻿Parameter,Mandatory?,Type
+emails,Yes,list[fact]
+dynamic_group_names,Yes,list[str]
+language,No,fact

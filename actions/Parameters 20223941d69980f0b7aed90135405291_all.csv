@@ -1,0 +1,5 @@
+﻿Parameter,Description,Mandatory?,Type
+screening_field_tag,field_tag of the screening field in the parent workflow,Yes,string
+provider,provider name to determine which provider screening will be performed against,Yes,string
+related_workflow_mappings,JSON Object to determine how to construct screening request_data from child workflow fields,Yes,object
+dedupe_config,JSON object to determine which fields to use for elimination of duplicates,No,object

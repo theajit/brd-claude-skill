@@ -1,0 +1,6 @@
+﻿Parameter,Mandatory?,Type
+name_format,Yes,string
+target_field_tag,Yes,string
+version_field_tag,Yes,string
+render_document_url,Yes,string
+context_template_slug,No,string

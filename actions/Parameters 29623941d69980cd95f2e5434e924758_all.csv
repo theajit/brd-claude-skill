@@ -1,0 +1,3 @@
+﻿Parameter,Description,Mandatory?,Type
+kind_tag,Expression that resolves to the questionnaire kind tag,Yes,FactExpression
+recipient_email,Expression that resolves to the test email address,Yes,FactExpression

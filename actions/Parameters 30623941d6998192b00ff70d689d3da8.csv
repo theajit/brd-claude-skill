@@ -1,0 +1,4 @@
+﻿Parameter,Type,Mandatory?
+target_field_tag,string,Yes
+version_field_tag,string,Yes
+context_template_slug,string,No

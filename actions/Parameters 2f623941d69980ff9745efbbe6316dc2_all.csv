@@ -1,0 +1,6 @@
+﻿Parameter,Mandatory?,Type
+kind,Yes,string
+tag,Yes,string
+name_path,Yes,string
+field_values_path,Yes,object
+data_object_reference_to_objects,Yes,object

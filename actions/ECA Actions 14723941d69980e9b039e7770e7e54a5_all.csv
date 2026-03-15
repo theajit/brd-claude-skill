@@ -1,0 +1,54 @@
+﻿Name,Allowed on events,Available in Studio,Available in Studio JSON editor,Deprecated?,Event Generated,Sync or Async
+cross_process_save_response,all,Yes,Yes,No,no event generated,async
+submit_step,all,Yes,Yes,No,submit_step,sync
+enable_step,all,Yes,Yes,No,enable_step,sync
+disable_step,all,Yes,Yes,No,disable_step,sync
+trigger_integration,all,,,Yes,receive_integration,sync
+schedule_integration,all,Yes,Yes,No,receive_integration,async
+update_field,all,Yes,Yes,No,no event generated,sync
+update_workflow,all,,,Yes,no event generated,sync
+change_access,all,Yes,Yes,No,no event generated,sync
+name_step_version,submit_step,Yes,Yes,No,no event generated,sync
+send_notification,all,Yes,Yes,No,no event generated,async
+create_child_workflow,all,,,Yes,no event generated,async
+start_workflow,all,Yes,Yes,No,no event generated,async
+create_child_workflow_from_integration_result,all,Yes,Yes,No,no event generated,async
+adjudicate_workflow,all,,,Yes,no event generated,sync
+adjudicate_integration_result,all,,,Yes,no event generated,sync
+assign_step,all,Yes,Yes,No,no event generated,sync
+save_response,all,Yes,Yes,No,save_response,sync
+sync_data_object,"create_object, submit_step",Yes,Yes,No,create_object,sync
+update_step_lock,all,Yes,Yes,No,update_step_lock,sync
+"trigger_hermes_integration ",all,Yes,Yes,No,no event generated,async
+undo_step,all,Yes,Yes,No,undo_step,sync
+invite_third_party_users,all,Yes,Yes,No,no event generated,sync
+screen_entity,all,Yes,Yes,No,no event generated,async
+update_workflow_v2,all,Yes,Yes,No,no event generated,sync
+bulk_status_update_data_object,submit_step,Yes,Yes,No,no event generated,sync
+link_data_object,"create_object, submit_step",Yes,Yes,No,no event generated,async
+deregister_screening_requests,all,Yes,Yes,No,no event generated,async
+generate_pdf_from_doc,submit_step,Yes,Yes,No,no event generated,async
+screen_related_workflows,all,Yes,Yes,No,no event generated,async
+bulk_update_child_workflow_status,all,,Yes,No,no event generated,async
+bulk_status_update_data_object_workflows,submit_step,,Yes,No,no event generated,async
+create_child_workflow_v2,all,Yes,Yes,No,create_child_workflows,async
+bulk_link_child_workflows,all,Yes,Yes,No,no event generated,sync
+set_object_relationship,all,Yes,Yes,No,no event generated,sync
+unset_object_relationship,all,Yes,Yes,No,no event generated,sync
+create_survey,all,Yes,Yes,No,no event generated,async
+delink_workflow,all,Yes,Yes,No,no event generated,sync
+set_screening_update_event_status,all,Yes,Yes,No,no event generated,async
+duplicate_check_on_object,,,Yes,No,no event generated,sync
+send_test_survey_email,all,Yes,Yes,No,no event generated,sync
+set_object_relationship_v2,all,,Yes,No,no event generated,sync
+remove_third_party_users,,,Yes,No,no event generated,sync
+bulk_status_update_data_object_workflows_v2,submit_step,,Yes,No,no event generated,async
+related_process_save_response,all,,Yes,No,no event generated,async
+start_workflow_v2,all,,Yes,No,complete_start_workflow,async
+cross_process_save_response_v2,all,,Yes,No,no event generated,async
+screen_related_workflows_v2,all,,Yes,No,no event generated,async
+bulk_update_child_workflow_status_v2,all,,Yes,No,no event generated,async
+update_screening_field_events_status,all,,Yes,No,no event generated,async
+async_save_response,all,,Yes,No,,async
+start_related_workflow_from_integration_result,all,,,No,complete_start_workflow,async
+report_ingestor,submit_step,,Yes,No,no event generated,async

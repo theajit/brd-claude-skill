@@ -1,0 +1,14 @@
+﻿Name,Description,Shorthand Support,Type
+Attribute,"This is used to extract information from workflow state such as workflow, field, step & step group.",No,attribute
+Value,This is used to define static value in configuration,No,value
+JMESPath,This is used for extracting information from workflow state using jmespath expression.,No,jmespath
+Jinja,This is used to extract values from workflow state using jinja expression.,No,jinja
+Data Object Reference,This is used to extract details from a data object reference. This is used when SDO data objects are involved.,No,data_object_reference
+Settings,"This is used to extract information such as workflow information, system settings, environment variables or system defined settings.",Yes,settings
+Formulae,This is used to perform complex operations (for instance sum) on workflow state information.,No,formulae
+Extra JSON,"Used to fetch the data from DataStore/ExtraJSON or substitute the mapped values ",No,extra_json
+Event,Used to fetch origin event’s metadata within rule chain,No,event
+Condition,It is used to evaluate conditions and return output based on satisfied condition. It can also be used to write conditional expressions which returns either true or false.,No,condition
+User Information,It is used to access user information within workflow.,No,user_info
+Screening Data Extraction Fact,Used to extract and aggregate field in screening matches against multiple search requests,No,
+Aggregation,This fact is used to calculate different type of aggregated values at runtime. Supported aggregations are: count of related workflows in parent child hierarchy and count of related workflows in alternate child workflow approach.,No,aggregation

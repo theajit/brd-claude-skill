@@ -1,0 +1,3 @@
+﻿Parameter,Type,Mandatory?
+tag,string,Yes
+status,string,Yes

@@ -1,0 +1,8 @@
+﻿Parameter,Description,Mandatory?,Type
+tag,Represent field tag where result will be stored,Yes,string
+object_tag,Object Type where search/duplicate will happen,Yes,string
+logic,Query to search for,Yes,object/JSON
+values,"values to search over ",Yes,object/JSON
+object status,Status to search across,No,list of str
+hierarchy,To define the object/search scope,No,object
+search_through_es,To use ElasticSearch for duplicate search,No,bool

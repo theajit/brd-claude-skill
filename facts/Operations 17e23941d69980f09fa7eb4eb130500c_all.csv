@@ -1,0 +1,26 @@
+﻿Name,Allowed Options,Description,Operation Type,Required Options
+Sum,precision,This operation is used to find sum of values.,arithmetic,
+Multiply,precision,This operation is to find product of one or more values.,arithmetic,
+Divide,precision,This operation is used to divide values.,arithmetic,
+Difference,"diff_param, precision",This operation is used to find difference between numbers or dates.,"arithmetic, date",diff_param
+Minimum,precision,This operation is used to find minimum value out of all given variables.,arithmetic,
+Maximum,precision,This operation is used to  find maximum value out of all given variables.,arithmetic,
+Average,precision,"This operation is used to find the average of all the given variables. ",arithmetic,
+Weighted Average,"precision, weights",This operation is used to find weighted average of all the given variables.,arithmetic,weights
+Concatenate,delimiter,This operation is used to concatenate multiple values together using delimiter specified in options.,string,delimiter
+Length,,This operation is used length of a text.,string,
+Sub string,"end, start",This operation is used to extract a sub string from the text value.,string,start
+Replace,"replace_string, replace_with, values_to_replace",This operation is used to replace characters within a text.,string,
+Split,"delimiter, index","This operation is used to split text using delimiter specified in the option, and then pick value at the index specified in the option.",string,"delimiter, index"
+Uppercase,,This operation is used to convert text values into uppercase.,string,
+Count,,This operation is used to count number of values in the array.,array,
+Append,,This operation is used to append new values into the array.,array,
+Prepend,,This operation is used to prepend new values into the array.,array,
+Coalesce,default_value,"This operation allow to perform coalesce operation on one or more values. First value to contain non-null value is returned. If all values are null, then default_value is returned.","arithmetic, array, date, string",default_value
+To Date,from_format,This formulae allows to convert a value into date from a string (text) & date time field response.,date,
+To Datetime,from_format,This formulae allows to convert a value into datetime from a string (text) & date time field response.,date,
+Now,,This formula returns the current timestamp,date,
+Timedelta,"subtract, units",This formula can be used to add or subtract a time delta to a timestamp,date,units
+normalize_date,output_format,This can be used to normalize a string value representing a date into a standard format,date,
+normalize_date_list,output_format,This can be used to normalize a list of date_string values,date,
+max,,This is used to find the maximum date from alist of dates,"array, date",

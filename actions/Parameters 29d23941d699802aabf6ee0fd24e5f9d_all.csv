@@ -1,0 +1,5 @@
+﻿Parameter,Mandatory?,Type
+data_object,Yes,object
+to_link_objects,Yes,object
+relation_name,Yes,string
+reverse_relationship,No,boolean

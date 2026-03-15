@@ -1,0 +1,7 @@
+﻿Operator Name,Operator Identifier,Description
+Equals,eq,This is used to check if left operand is equal to right operand in a condition configuration.
+Not Equals,is_not,This is used to check if left operand is not equal to right operand in a condition configuration.
+Less than,less_than,This is used to check if left operand is less than right operand in a condition configuration.
+Greater than,greater_than,This is used to check if left operand is greater than right operand in a condition configuration.
+Contains,contains,This is used to check if left operand is contains right operand in a condition configuration.
+Not contains,not_contains,This is used to check if left operand does not contains right operand in a condition configuration.
